@@ -1,4 +1,4 @@
-![Logo](https://peanutfish.github.io/microwavebasic/basic.png)
+![Logo](https://peanutfish.github.io/microwavebasic/basic_inverted.png)
 
 # Welcome to MicrowaveBASIC Wiki!
 
