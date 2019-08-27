@@ -38,4 +38,12 @@ When a file can't be read/written, fileman.cpp will output an error.
 * `File Error! <file> doesn't exist.` The file you attempted to load doesn't exist.
 
 ## 4. [string*.cpp] Type error - Expression errors
-WIP.
+
+### 4.1. stringop.cpp
+When stringop.cpp shows an error, it will return 0 but the program will continue.
+
+- *Syntax Errors*
+  - `Pointer out of range.` This happen when you put too many operators in one expression.
+  - `Misplaced operator/variable.` That means you misplaced an operator/variable.
+  - `Invalid system variable` This is what that happens when you attempt using a non-existent system varible/modifier (see more in Variables/Modifiers)
+  - `Unknown Character` You inserted a foreign character that has nothing to do in the expression.
