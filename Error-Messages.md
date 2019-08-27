@@ -35,3 +35,7 @@ When a file can't be read/written, fileman.cpp will output an error.
 * `File Error! Unable to open file.` fileman.cpp couldn't simply open the file.
 
 ### 3.2. When loading a file
+* `File Error! <file> doesn't exist.` The file you attempted to load doesn't exist.
+
+## 4. [string*.cpp] Type error - Expression errors
+WIP.
